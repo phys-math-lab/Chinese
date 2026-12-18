@@ -37,12 +37,21 @@ button,select{font-family:inherit;color:inherit}
     background-color:var(--paper);
     background-image:repeating-linear-gradient(0deg, rgba(255,255,255,0.025) 0px, rgba(255,255,255,0.025) 1px, transparent 1px, transparent 3px), var(--paper);
   }
-  html[data-theme="dark"] .list-toggle-btn, html[data-theme="dark"] .lesson-bar, html[data-theme="dark"] .chip,
-  html[data-theme="dark"] .mode-tab, html[data-theme="dark"] .panel, html[data-theme="dark"] .panel select,
-  html[data-theme="dark"] .go.ghost, html[data-theme="dark"] .qc, html[data-theme="dark"] .speak-btn,
-  html[data-theme="dark"] .see, html[data-theme="dark"] .stamp-ring, html[data-theme="dark"] .done-card,
-  html[data-theme="dark"] .list-section, html[data-theme="dark"] .btn,
-  html[data-theme="dark"] [style*="background:#fff"]{
+  html[data-theme="dark"] .list-toggle-btn:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .lesson-bar:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .chip:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .mode-tab:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .panel:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .panel select:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .go.ghost:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .qc:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .speak-btn:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .see:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .stamp-ring:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .done-card:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .list-section:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] .btn:not(.on):not(.active):not([aria-pressed="true"]),
+  html[data-theme="dark"] [style*="background:#fff"]:not(.on):not(.active):not([aria-pressed="true"]) {
     background-color:var(--paper-2) !important;
     border-color:var(--line);
   }
